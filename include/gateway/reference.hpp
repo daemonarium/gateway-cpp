@@ -1,6 +1,6 @@
 #pragma once
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 #include "gateway/expr.hpp"
 #include "gateway/gateway_observable.hpp"
 #include "gateway/gateway_reference_ops.hpp"

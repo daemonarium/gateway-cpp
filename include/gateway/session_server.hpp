@@ -7,7 +7,7 @@
 #include "gateway/session.hpp"
 #include "gateway/session_rpc.hpp"
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 #include "observable/socket_mux.hpp"
 #include "serialization/compressed_codec.hpp"
 #include "serialization/socket_rpc_server.hpp"

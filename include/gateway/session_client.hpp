@@ -1,6 +1,6 @@
 #pragma once
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 #include "gateway/api_connection.hpp"
 #include "gateway/expr.hpp"
 #include "gateway/generated/session_rpc_client.hpp"

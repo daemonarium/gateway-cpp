@@ -12,7 +12,7 @@
 
 #include "test_socket_utils.hpp"
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 #include "gateway/expr.hpp"
 #include "gateway/session_client.hpp"
 #include "gateway/session_server.hpp"

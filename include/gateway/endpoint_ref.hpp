@@ -3,7 +3,7 @@
 #include "gateway/expr.hpp"
 #include "gateway/types.hpp"
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 
 #include <cstdint>
 #include <functional>

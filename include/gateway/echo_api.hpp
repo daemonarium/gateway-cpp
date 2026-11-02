@@ -4,7 +4,7 @@
 #include "gateway/frame_io.hpp"
 #include "gateway/types.hpp"
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 #include "serialization/socket_rpc_server.hpp"
 #include "serialization/socket_transport.hpp"
 #include "serialization/type_description.hpp"

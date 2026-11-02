@@ -2,7 +2,7 @@
 
 #include "gateway/frame_io.hpp"
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 #include "serialization/rpc.hpp"
 #include "serialization/socket_message_channel.hpp"
 

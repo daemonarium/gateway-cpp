@@ -5,7 +5,7 @@
 #include "observable/stream_receiver.hpp"
 #include "serialization/promise.hpp"
 
-#include "examples/structures/stream_protocol.hpp"
+#include "serialization/stream_protocol.hpp"
 
 #include <cstdint>
 #include <functional>

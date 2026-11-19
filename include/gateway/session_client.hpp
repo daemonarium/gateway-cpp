@@ -80,6 +80,9 @@ namespace waos {
           rpc_->handle_data();
         }
 
+        // When this session's peer is a kernel process, open a monitor socket
+        // and keep waos::watch_rpc_peer(socket, rpc()) alive. Loopback tests skip it.
+
         void handle_drain() {
           if(socket_mux_) socket_mux_->on_writable();
         }
